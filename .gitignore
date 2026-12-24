@@ -73,3 +73,6 @@ tmp/**
 
 # todos
 todo
+
+# vscode
+.vscode/
