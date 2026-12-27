@@ -2,6 +2,10 @@
 
 For a full list of changes, see the history on [GitHub](https://github.com/hapytex/unicode-tricks).
 
+## Version 0.14.2.0
+
+Bound changes to let it work with more modern `lts` versions.
+
 ## Version 0.14.1.0
 
 Extra superscript and subscript characters in the `Data.Char.Small` module.
